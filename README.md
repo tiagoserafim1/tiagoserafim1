@@ -53,9 +53,8 @@ My goal is to grow professionally, contribute to real-world projects, and contin
 | 🐍 Python Programming Language | Fundação Bradesco | ✅ Completed |
 | 🧠 Programming Logic | SENAI | ✅ Completed |
 | 🖥️ IT Essentials | Cisco | ✅ Completed |
-| 🌐 CCNA1 – Introduction to Networks | Cisco | 🔄 In Progress |
-| 🔒 CyberOps Associate | Cisco | 🔄 In Progress |
-
+| 🌐 CCNA1 – Introduction to Networks | Cisco |  ✅ Completed |
+| 🔒 CyberOps Associate | Cisco |  ✅ Completed |
 ---
 
 <div align="center">
